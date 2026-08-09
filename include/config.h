@@ -1,0 +1,14 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define LED_PIN 2
+
+#define LOG_QUEUE_SIZE 10
+#define LOG_DELAY_MS 100
+
+#define LED_PERIOD_MS 500
+#define HEARTBEAT_PERIOD_MS 1000
+#define MONITOR_PERIOD_MS 3000
+#define LOAD_PERIOD_MS 1000
+
+#endif
